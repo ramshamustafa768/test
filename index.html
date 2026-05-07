@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+      .nav-link {
+    transition: 0.3s;
+    font-size: 21px;
+    font-weight: normal;
+    color: black;
+  }
+
+  .nav-link:hover {
+    color: rgb(70, 69, 87);
+  }
+
+
+
+
+/* =========================
+   Responsive Media Queries
+========================= */
+
+@media (max-width: 992px) {
+
+  /* Navbar */
+  .navbar .container{
+    margin-left: 0 !important;
+  }
+
+  .navbar-collapse{
+    margin-left: 0 !important;
+    text-align: center;
+    padding-top: 20px;
+  }
+
+  .navbar-nav{
+    align-items: center !important;
+    gap: 15px !important;
+  }
+
+  form.d-flex{
+    flex-direction: column;
+    align-items: center;
+    gap: 15px !important;
+    margin-top: 20px;
+  }
+
+  form .btn{
+    margin-right: 0 !important;
+  }
+
+  /* Hero Section */
+  .display-5{
+    font-size: 40px;
+    text-align: center;
+  }
+
+  h2{
+    font-size: 35px !important;
+    text-align: center;
+  }
+
+  .lead{
+    text-align: center;
+  }
+
+  .d-md-flex{
+    justify-content: center !important;
+  }
+
+  /* Clients Section */
+  .mg2{
+    gap: 50px !important;
+  }
+
+  .mg2 img{
+    width: 90%;
+    max-width: 600px;
+  }
+
+  h1{
+    margin-left: 0 !important;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+  /* Logo */
+  .navbar img{
+    width: 120px;
+  }
+
+  /* Hero Image */
+  .img-fluid{
+    width: 100% !important;
+    height: auto;
+  }
+
+  .display-5{
+    font-size: 30px;
+  }
+
+  h2{
+    font-size: 28px !important;
+  }
+
+  .lead{
+    font-size: 14px;
+  }
+
+  /* Buttons */
+  .btn{
+    width: 100%;
+  }
+
+  /* Clients Heading */
+  div h1{
+    font-size: 28px;
+  }
+
+  div p{
+    font-size: 16px;
+  }
+
+  /* Client Logos */
+  .mg2{
+    gap: 20px !important;
+  }
+
+  .mg2 img{
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+    </style>
+      </head>
+
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container ms-5 ">
+    <img src="./asset/Logo (1).png" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end " id="navbarSupportedContent" style="margin-left: 100px;" >
+      <ul class="navbar-nav me-5 mb-lg-0 gap-4" style="display: flex; align-items: end; flex-wrap: nowrap;">
+        <li class="nav-item">
+          <a class=" nav-link activ" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#">Services</a>
+        </li>
+                <li class="nav-item">
+          <a class="nav-link " href="#">Feature</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Testimonial</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">FAQ</a>
+        </li>
+    </div>
+</div>
+      <form class="d-flex gap-4" role="search">
+         <div class="d-grid gap-2 d-md-flex justify-content-md-start"> <button type="button" class="box  btn text-success btn-lg px-4 me-md-2">LOgin</button> 
+
+        <button class=" box btn btn-outline-secondary " type="submit"  style="margin-right: 200px; padding: 25px; line-height: 0; background-color: rgb(89, 144, 34); color: aliceblue;">Sign up</button>
+      </form>
+</nav> <br> <br>
+<!---NAV END-->
+<!------- hero-->
+<div class="container col-xxl-8 px-4 py-5">
+     <div class="row flex-lg-row-reverse align-items-center g-5 py-5"> <div class="col-10 col-sm-8 col-lg-6">
+     <img src="./asset/Illustration (4).png" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy"> </div> <div class="col-lg-6">
+     <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Lessons and insights </h1>  <h2 style="color: rgb(155, 203, 108); font-size: 49px; font-weight: bolder;">from 8 years</h2> <p class="lead">Where to grow your business as a photographer: site or social media?.</p>
+ <div class="d-grid gap-2 d-md-flex justify-content-md-start"> <button type="button" class="btn  btn-lg px-4 me-md-2"    style="border: 2px solid green;  background-color: rgb(98, 124, 98);  color:rgb(161, 166, 161);">Register</button>  </div> </div> </div> </div>
+   <!------- HERO END-->
+
+<div style=" font-size: 30px; text-align: center;" >
+    <h1 style="margin-left: 160px; margin-left: 200px;">Our Clients</h1> <br>
+    <p>We have been working with some Fortune 500+ clients</p>
+</div> <br>
+
+        <div class="mg2"  style="display: flex; gap: 150px; flex-wrap: wrap; justify-content: center; align-items: center; " >
+            <img src="./asset/Clients Logos.png" alt="">
+     </div>
+ <br> <br>
+
+<div class="container">
+  <div class="row">
+
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <div class="card p-3 text-center">
+        <img src="./asset/Icon.png" alt="" width="60" class="mx-auto">
+        
+        <h5 class="card-title mt-3">
+          Membership Organisations
+        </h5>
+
+        <p class="card-text">
+          Our membership management software provides full
+          automation of membership renewals and payments
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+      <div class="card p-3 text-center">
+        <img src="./asset/Icon.png" alt="" width="60" class="mx-auto">
+
+        <h5 class="card-title mt-3">
+          Membership Organisations
+        </h5>
+
+        <p class="card-text">
+          Our membership management software provides full
+          automation of membership renewals and payments
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+      <div class="card p-3 text-center">
+        <img src="./asset/Icon.png" alt="" width="60" class="mx-auto">
+
+        <h5 class="card-title mt-3">
+          Membership Organisations
+        </h5>
+
+        <p class="card-text">
+          Our membership management software provides full
+          automation of membership renewals and payments
+        </p>
+      </div>
+    </div>
+     
+  </div>
+</div>
+<div class="container col-xxl-8 px-4 py-5 d-flex align-items-center gap-5">
+
+    <!-- Image -->
+    <img src="./asset/Frame 35.png" alt="" class="img-fluid">
+
+    <!-- Text -->
+    <div>
+        <h1>The unseen of spending three years at Pixelgrade</h1>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Sed sit amet justo ipsum. Sed accumsan quam vitae est
+            varius fringilla. Pellentesque placerat vestibulum lorem
+            sed porta. Nullam mattis tristique iaculis. Nullam pulvinar
+            sit amet risus pretium.
+
+            Etiam quis massa pulvinar, aliquam quam vitae,
+            tempus sem. Donec elementum pulvinar odio.
+        </p>
+    </div>
+</div>  
+
+<div class="container col-xxl-8 px-4 py-5 d-flex align-items-center gap-5">
+    
+    <h1>
+        Helping a local business <br>
+        reinvent itself
+    </h1>
+
+    <img src="./asset/Icon.png" alt="">
+
+    <div>
+        <p class="mb-0">2,245,341</p>
+        <p class="mb-0">Members</p>
+    </div>
+      
+    <img src="./asset/Icon.png" alt="">
+
+    <div>
+        <p class="mb-0">2,245,341</p>
+        <p class="mb-0">Members</p>
+    </div>
+
+
+</div>
+
+<div class="container col-xxl-8 px-4 py-5 d-flex align-items-center gap-5">
+
+    <!-- Image -->
+    <img src="./asset/Frame 35.png" alt="" class="img-fluid">
+
+    <!-- Text -->
+    <div>
+        <h1>The unseen of spending three years at Pixelgrade</h1>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Sed sit amet justo ipsum. Sed accumsan quam vitae est
+            varius fringilla. Pellentesque placerat vestibulum lorem
+            sed porta. Nullam mattis tristique iaculis. Nullam pulvinar
+            sit amet risus pretium.
+
+            Etiam quis massa pulvinar, aliquam quam vitae,
+            tempus sem. Donec elementum pulvinar odio.
+        </p>
+    </div>
+</div>  
+ <div class="container col-xxl-8 px-4 py-5 d-flex align-items-center gap-5">
+
+    <!-- Image -->
+    <img src="./asset/image 9.png" alt="" class="img-fluid">
+
+    <!-- Text -->
+    <div>
+        <h1>The unseen of spending three years at Pixelgrade</h1>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Sed sit amet justo ipsum. Sed accumsan quam vitae est
+            varius fringilla. Pellentesque placerat vestibulum lorem
+            sed porta. Nullam mattis tristique iaculis. Nullam pulvinar
+            sit amet risus pretium.
+
+            Etiam quis massa pulvinar, aliquam quam vitae,
+            tempus sem. Donec elementum pulvinar odio.
+        </p>
+    </div>
+</div>  
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
